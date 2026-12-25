@@ -77,4 +77,5 @@ def home():
     return render_template_string(PAGE, info=info, score=score, tips=tips)
 
 
-app.run()
+if __name__ == "__main__":
+    app.run()
